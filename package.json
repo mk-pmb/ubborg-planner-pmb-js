@@ -30,7 +30,7 @@
     "test": "test"
   },
   "eslintConfig": { "extends": "nodejs-pmb" },
-  "scripts": { "test": "nodejs test/all.js" },
+  "scripts": { "test": "bash test/all.sh" },
 
   "dependencies": {
     "concise-value-preview-pmb": "^0.1.1",
@@ -75,9 +75,10 @@
     "yamlify-safe-pmb": "^0.1.2"
   },
   "devDependencies": {
-    "eslint-config-nodejs-pmb": "^0.3.13",
+    "eslint-config-nodejs-pmb": "^0.3.22",
     "eslint-plugin-json-light-pmb": "^1.0.7",
-    "eslint-plugin-n": "^17.16.2"
+    "eslint-plugin-n": "^18.6.0",
+    "eslint-pretty-pmb": "^1.0.8"
   },
 
 
