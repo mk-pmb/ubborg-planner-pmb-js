@@ -48,7 +48,6 @@
     "map-merge-defaults-pmb": "^0.1.0",
     "merge-options": "^3.0.4",
     "minimist": "^1.2.5",
-    "nofs": "^0.12.3",
     "obj-map-merge": "^0.1.2",
     "objpop": "^0.3.6",
     "p-each-series": "^2.2.0",
