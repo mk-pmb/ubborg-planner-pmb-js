@@ -1,6 +1,8 @@
 // -*- coding: utf-8, tab-width: 2 -*-
 
+import 'p-fatal';
 import 'usnam-pmb';
+
 import minimist from 'minimist';
 import pMap from 'p-map';
 import makeFirstAvailModLoader from 'load-first-avail-module';

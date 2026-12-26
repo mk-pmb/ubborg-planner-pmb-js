@@ -52,6 +52,7 @@
     "obj-map-merge": "^0.1.2",
     "objpop": "^0.3.6",
     "p-each-series": "^2.2.0",
+    "p-fatal": "^0.1.7",
     "p-immediate": "^3.2.0",
     "p-map": "^4.0.0",
     "p-props": "^4.0.0",
